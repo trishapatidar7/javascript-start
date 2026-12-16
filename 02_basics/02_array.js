@@ -19,8 +19,6 @@ const anotherArr = [1, 2, 3, [4, 5, 6], 7,[6,7,[4,5]]];
 const real_anotherArr = anotherArr.flat(Infinity);
 console.log(real_anotherArr); 
 
-
-
 console.log(Array.isArray("Trisha"));
 console.log(Array.from("Trisha"));
 console.log(Array.from({name: "trisha"})) //intersting ..output []

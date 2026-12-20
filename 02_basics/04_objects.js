@@ -9,7 +9,7 @@ tinderUser.name = "Sammy"
 tinderUser.isLoggedIn = false
 
 console.log(tinderUser);
-
+//nested object
 const regularUser = {
     email: "some@gmail.com",
     fullname: {

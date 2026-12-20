@@ -13,3 +13,15 @@ console.log(courseName);
 
 const {courseInstructor: instructor} = course; //also can give nicknames to big words
 console.log(instructor);
+
+JSON API //object without  name
+{
+   "name": "Trisha",
+   "email": "trisha@email.com"
+}
+//array of JSON 
+[
+    {},
+    {},
+    {}
+]

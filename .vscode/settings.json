@@ -7,5 +7,8 @@
     "editor.suggestOnTriggerCharacters": true,
     "editor.inlineSuggest.enabled": true,
     "editor.tabCompletion": "on",
-    "javascript.suggest.enabled": true
+    "javascript.suggest.enabled": true,
+    "github.copilot.enable": {
+        "*": true
+    }
 }

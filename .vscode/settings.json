@@ -1,14 +1,19 @@
 {
     "editor.quickSuggestions": {
         "other": "on",
-        "comments": "off",
+        "comments": "on",
         "strings": "on"
     },
     "editor.suggestOnTriggerCharacters": true,
+    "editor.suggest.preview": true,
     "editor.inlineSuggest.enabled": true,
+    "editor.inlineSuggest.triggerMode": "always",
+    "editor.inlineSuggest.showToolbar": "onHover",
     "editor.tabCompletion": "on",
     "javascript.suggest.enabled": true,
     "github.copilot.enable": {
-        "*": true
-    }
+        "*": true,
+        "javascript": true
+    },
+    "github.copilot.editor.enableAutoCompletions": true
 }
